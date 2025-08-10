@@ -1,0 +1,22 @@
+@font-face{
+	font-family: "policeP";
+	src: url("Pokemon-Hollow.woff") format("woff2");
+		url("Pokemon-Solid.woff") format("woff");
+		font-weight: normal;
+		font-style: normal;
+		color: 
+}
+
+body{
+	font-family: "policeP";
+}
+body img{
+	padding-left:20px;
+}
+h3{
+	color: white;
+}
+p{
+	
+	color: white;
+}
